@@ -41,3 +41,5 @@ input[type=range]{-webkit-appearance:none;appearance:none;flex:1;min-width:0;hei
 @media(max-height:720px){.mitte .gross{height:104px}.mitte{gap:9px}.evt{padding:7px 14px;font-size:17px;margin:0}.plus{font-size:72px;line-height:1}}
 
 .lh{text-align:center;font-size:19px;font-weight:700;color:#8fd3ff;margin:0}.lh.jetzt{color:#ffc65c}.zeit.lese i{background:#8fd3ff}.spiel.zu .wahl button,.spiel.zu .ord button,.spiel.zu .kn{opacity:.85;pointer-events:none}
+
+.emo{font-size:64px;line-height:1.2;text-align:center}.wahl u{text-decoration:none;font-size:34px;line-height:1}.kn.kurz{width:auto;font-size:17px;min-height:48px;margin-top:10px}

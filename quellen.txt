@@ -20,6 +20,26 @@ b18.webp: Cinnamon Sticks | CC0 | Foodie Girl | https://stocksnap.io/photo/cinna
 b19.webp: Gingerbread house | CC0 | joncutrer | https://www.flickr.com/photos/47121680@N00/51766545637
 b20.webp: Hot air balloons on lake, Albany Oregon | PDM | Bonnie Moreland (free images) | https://www.flickr.com/photos/66741228@N05/43354924905
 b21.webp: Sunflowers at the Packer Farm Place, Hood River, Oregon | PDM | Bonnie Moreland (free images) | https://www.flickr.com/photos/66741228@N05/52300615479
+b22.webp: Zebra (24694097565) | CC0 | Mussi Katz | https://commons.wikimedia.org/wiki/File:Zebra_(24694097565).jpg
+b23.webp: St. Sava's Day pretzel 01 | CC0 | BuhaM | https://commons.wikimedia.org/wiki/File:St._Sava%27s_Day_pretzel_01.jpg
+b24.webp: Golden Gate Bridge in 2012 as seen from Battery Spencer | CC0 | Choinowski | https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_in_2012_as_seen_from_Battery_Spencer.jpg
+b25.webp: Sea turtle swimming (Unsplash) | CC0 | Randall Ruiz ruizra | https://commons.wikimedia.org/wiki/File:Sea_turtle_swimming_(Unsplash).jpg
+b26.webp: View of a full Moon photographed from Apollo 11 spacecraft | PD (NASA) | NASA | https://images.nasa.gov/details/as11-44-6667
+b27.webp: Red-eyed tree frog Belize 03 | CC0 | Nosferattus | https://commons.wikimedia.org/wiki/File:Red-eyed_tree_frog_Belize_03.jpg
+b28.webp: The Windmills of Zaanse Schans, Netherlands. (48844023182) | CC0 | Mustang Joe | https://commons.wikimedia.org/wiki/File:The_Windmills_of_Zaanse_Schans,_Netherlands._(48844023182).jpg
+b29.webp: Strawberries (249191619) | CC0 | Daniel Rueda | https://commons.wikimedia.org/wiki/File:Strawberries_(249191619).jpeg
+b30.webp: African bush elephant (Loxodonta africana), Masai Mara | CC0 | Hobbyfotowiki | https://commons.wikimedia.org/wiki/File:African_bush_elephant_(Loxodonta_africana),_Masai_Mara.jpg
+b31.webp: Sphinx with the third pyramid | CC0 | Hesham Ebaid | https://commons.wikimedia.org/wiki/File:Sphinx_with_the_third_pyramid.jpg
+b32.webp: Phoenicopterus ruber in São Paulo Zoo | CC0 | Wilfredo Rodríguez (Wilfredor) | https://commons.wikimedia.org/wiki/File:Phoenicopterus_ruber_in_S%C3%A3o_Paulo_Zoo.jpg
+b33.webp: TJDW Stonehenge 20111107 | CC0 | Tristan J. Wilson | https://commons.wikimedia.org/wiki/File:TJDW_Stonehenge_20111107.tif
+b34.webp: Hedgehog on grass in the morning | CC0 | byapryl | https://commons.wikimedia.org/wiki/File:Hedgehog_on_grass_in_the_morning.jpg
+b35.webp: View of the ISS as seen during fly-around | PD (NASA) | NASA | https://images.nasa.gov/details/sts098-312-025
+b36.webp: Strea di lama | CC0 | Sjovollen | https://commons.wikimedia.org/wiki/File:Strea_di_lama.jpg
+b37.webp: Parliament and Big Ben (Unsplash) | CC0 | Marcin Nowak marcin | https://commons.wikimedia.org/wiki/File:Parliament_and_Big_Ben_(Unsplash).jpg
+b38.webp: Peacock-842165 | CC0 | https://pixabay.com/users/primalimage-1175003/ | https://commons.wikimedia.org/wiki/File:Peacock-842165.jpg
+b39.webp: Horseshoe Falls, Niagara, Ontario, Canada | CC0 | Salwa Farwaneh Dameh | https://commons.wikimedia.org/wiki/File:Horseshoe_Falls,_Niagara,_Ontario,_Canada.jpg
+b40.webp: Visite à Giraffe Centre au Kénya en marge de Wikimania 2025 01 | CC0 | Yasield | https://commons.wikimedia.org/wiki/File:Visite_%C3%A0_Giraffe_Centre_au_K%C3%A9nya_en_marge_de_Wikimania_2025_01.jpg
+b41.webp: Berlin Brandenburg Gate (28150532233) | CC0 | Gary Todd from Xinzheng, China | https://commons.wikimedia.org/wiki/File:Berlin_Brandenburg_Gate_(28150532233).jpg
 
 Landkarten: Natural Earth (gemeinfrei)
 Schriften: Josefin Sans, Figtree (SIL Open Font License)
