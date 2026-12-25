@@ -1,0 +1,28 @@
+Bilder (CC0 bzw. gemeinfrei, zugeschnitten):
+b01.webp: Great Horned Owl | PDM | YellowstoneNPS | https://www.flickr.com/photos/80223459@N05/13449706453
+b02.webp: Red fox hunting near Mud Volcano | PDM | YellowstoneNPS | https://www.flickr.com/photos/80223459@N05/26037387548
+b03.webp: Photo of the Week - American Red Squirrel (MA) | PDM | U. S. Fish and Wildlife Service - Northeast Region | https://www.flickr.com/photos/43322816@N08/9451993038
+b04.webp: Moose in McDonald Creek (2) | PDM | GlacierNPS | https://www.flickr.com/photos/43288043@N04/18749248744
+b05.webp: Polar Bear Female With Cubs Along the Beaufort Sea | PDM | USFWSAlaska | https://www.flickr.com/photos/54775250@N07/5165301186
+b06.webp: King Penguins (10) | CC0 | Bernard Spragg | https://www.flickr.com/photos/88123769@N02/8670571081
+b07.webp: Butterfly Flowers | CC0 | Jeffrey Betts | https://stocksnap.io/photo/butterfly-flowers-3BFB0C0E3C
+b08.webp: Released to Public: Africa and Middle East (NASA) | PDM | pingnews.com | https://www.flickr.com/photos/39735679@N00/446808930
+b09.webp: Saturn | PDM | NASA Hubble | https://www.flickr.com/photos/144614754@N02/55170194560
+b10.webp: Neuschwanstein Castle (532850) | CC0 | cameralends | https://commons.wikimedia.org/w/index.php?curid=46307855
+b11.webp: The Eiffel Tower, Paris | CC0 | Mustang Joe | https://www.flickr.com/photos/63234672@N04/20520637385
+b12.webp: Colosseum, Rome | CC0 | Image Catalog | https://www.flickr.com/photos/132795455@N08/23422134363
+b13.webp: New York & The statue of Liberty | CC0 | Pierre Blaché | https://www.flickr.com/photos/141783395@N02/49362991773
+b14.webp: The Taj Mahal (11) | CC0 | Unseen Horizons | https://www.flickr.com/photos/54901499@N08/16609123014
+b15.webp: Free Leaning tower Pisa image | CC0 | None | https://www.rawpixel.com/image/5907372/photo-image-public-domain-free-building
+b16.webp: Pineapples | CC0 | Thad Zajdowicz | https://www.flickr.com/photos/40632439@N00/16256685132
+b17.webp: Piano Keys | CC0 | Freestocks.org | https://stocksnap.io/photo/piano-keys-DPYMRMG50T
+b18.webp: Cinnamon Sticks | CC0 | Foodie Girl | https://stocksnap.io/photo/cinnamon-sticks-JRENBKQ5RE
+b19.webp: Gingerbread house | CC0 | joncutrer | https://www.flickr.com/photos/47121680@N00/51766545637
+b20.webp: Hot air balloons on lake, Albany Oregon | PDM | Bonnie Moreland (free images) | https://www.flickr.com/photos/66741228@N05/43354924905
+b21.webp: Sunflowers at the Packer Farm Place, Hood River, Oregon | PDM | Bonnie Moreland (free images) | https://www.flickr.com/photos/66741228@N05/52300615479
+
+Landkarten: Natural Earth (gemeinfrei)
+Schriften: Josefin Sans, Figtree (SIL Open Font License)
+3D-Bibliothek: three.js (MIT)
+QR-Code: qrcode-generator (MIT)
+Musik und Klänge: im Browser selbst erzeugt, Melodien gemeinfrei
