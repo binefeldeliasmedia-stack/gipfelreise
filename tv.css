@@ -80,3 +80,7 @@ body.blo #fuss{visibility:hidden}.opts.viel .opt .wer{position:absolute;right:22
 #s:has(.linie) .mz:not(.kl) .mod{--m:280px}
 .po img{clip-path:polygon(0 0,100% 0,100% 38%,72% 38%,72% 100%,0 100%)}
 #s:has(.zwei) .bester.drei{margin-top:-14px;transform:translateY(-10px);animation:none}
+
+.rang .rest{font-size:23px;white-space:nowrap}.rz.fern .po{opacity:.45}.rz u{text-decoration:none;background:#ffc65c;color:#1a2150;border-radius:12px;padding:2px 9px;font-size:26px;font-weight:800;flex:none}.gr-i{width:38px;height:38px;border-radius:50%;background:var(--f);padding:7px;flex:none}.gr-i svg{width:100%;display:block}
+.rang.dopp{width:980px;padding:22px 26px}.rang.dopp .rl{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(var(--z),auto);grid-auto-flow:column;column-gap:30px}.rang.dopp .rz{height:62px;gap:10px;font-size:29px;min-width:0}.rang.dopp .rz b{width:36px;font-size:28px}.rang.dopp .rz .po{width:50px;height:50px}.rang.dopp .rz em{font-size:26px}.rang.dopp .rz small{width:54px;font-size:30px}
+#s:has(.rang.dopp) .band{max-width:810px;font-size:46px}body:has(.rang.dopp) .evt{max-width:800px;font-size:30px}
