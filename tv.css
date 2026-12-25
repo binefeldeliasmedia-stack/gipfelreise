@@ -55,3 +55,5 @@ h1,h3,.frage,.titel{font-family:Josefin,Figtree,sans-serif;font-weight:700;line-
 
 body.blo #fuss{visibility:hidden}.opts.viel .opt .wer{position:absolute;right:22px;bottom:14px}.opts.viel em{padding-right:380px}
 .fz{flex:none}
+
+.uhr.lese b{font-size:44px;min-width:230px;white-space:nowrap}.uhr.lese .balken i{background:#8fd3ff}.bester.drei{gap:44px}.bester.drei div{display:flex;gap:14px;align-items:center;white-space:nowrap}.bester.drei b{color:#ffc65c}.bester.drei em{font-style:normal;color:#8ff0b0}.re .bester.drei{gap:18px}

@@ -39,3 +39,5 @@ input[type=range]{-webkit-appearance:none;appearance:none;flex:1;min-width:0;hei
 .far{gap:6px;flex-wrap:wrap}@media(max-width:400px){.fb{width:34px;height:34px}.fb.rad{padding:0 9px;font-size:15px}}@media(max-width:380px){#ks{display:none}}.frage,h2{hyphens:auto;-webkit-hyphens:auto;hyphenate-limit-chars:14 6 5}
 #ks:not(:empty)+#krone{margin-left:0}@media(max-width:380px){#ks:not(:empty)+#krone{margin-left:auto}}
 @media(max-height:720px){.mitte .gross{height:104px}.mitte{gap:9px}.evt{padding:7px 14px;font-size:17px;margin:0}.plus{font-size:72px;line-height:1}}
+
+.lh{text-align:center;font-size:19px;font-weight:700;color:#8fd3ff;margin:0}.lh.jetzt{color:#ffc65c}.zeit.lese i{background:#8fd3ff}.spiel.zu .wahl button,.spiel.zu .ord button,.spiel.zu .kn{opacity:.85;pointer-events:none}
